@@ -1,8 +1,10 @@
 # HPC Energy and Carbon-Emission Modeling
 
-HiMCM 2024 · Problem B · Team 15253 · Honorable Mention
+HiMCM · Problem B · Team 15253 · Honorable Mention
 
-The 24-page team report models electricity demand and carbon emissions associated with data centers, AI computing and cryptocurrency. It compares renewable-energy growth scenarios and their effects on projected electricity supply gaps.
+The model estimates computing electricity demand from data centers, AI and cryptocurrency under average utilization and full-capacity assumptions. It also converts electricity consumption into carbon emissions and estimates water usage using water-use effectiveness.
+
+Six renewable-energy growth scenarios from 10% to 22% are compared to study gaps between total electricity demand and clean-energy supply. See Figure 15 and Table 4, p. 13.
 
 - [Team report (PDF)](HiMCM-Electricity-Demand.pdf)
 
