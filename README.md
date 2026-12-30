@@ -1,26 +1,15 @@
-# Environmental Impact Analysis of High-Performance Computing
+# HPC Energy and Carbon-Emission Modeling
 
-**HiMCM 2024 · Problem B · Team 15253 · Honorable Mention**
-
-[Read the 24-page team report (PDF)](HiMCM-Electricity-Demand.pdf)
-
-## What we modeled
-
-Our team estimated how the growth of data centers, artificial intelligence and cryptocurrency could affect global electricity demand. We compared utilization assumptions, translated power consumption into carbon emissions and estimated water use for 2030.
+HiMCM Team Project — Honorable Mention | November 2024–February 2025
 
 ## My contribution
 
-I compared six scenarios for renewable energy growth. The model was particularly sensitive to the assumed annual growth rate.
+- Modeled electricity demand and carbon emissions from data centers, AI computing, and cryptocurrency in a HiMCM team project awarded an Honorable Mention.
+- Used Google Colab to interpret historical trends and forecast demand through 2030, then compared renewable-energy growth scenarios and their effects on projected supply gaps and emissions.
+- Contributed modeling, data interpretation, and charts to a 24-page team report.
 
-| Assumed annual growth | Projected year clean power could meet modeled demand |
-| --- | --- |
-| 14% | 2035 |
-| 16% | 2033 |
+## Materials
 
-In this comparison, a two-percentage-point change moved the projected crossover forward by two years. The dates depend on the model's demand and energy supply assumptions.
-
-**Methods** · Exponential trend fitting, scenario analysis and visualization in Google Colab.
-
----
+- [Team report (24-page PDF)](HiMCM-Electricity-Demand.pdf)
 
 [View all projects](https://github.com/TracyX1a0)
